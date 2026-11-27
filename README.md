@@ -24,10 +24,12 @@ Setelah mengubah, commit dan push ke branch `main` di repo `bangbim90/aiclub-boo
 
 ## Catatan status (27 Nov 2026)
 
+- **Hosting belum aktif**: repo + workflow GitHub Pages sudah siap, tetapi akun GitHub belum pernah menyalakan Pages. Token yang tersedia tidak punya izin `Pages` (API balas 403), dan token Cloudflare ditolak dari IP VPS ini (kode 9109). Perlu satu klik manual: Settings repo → Pages → Source: **GitHub Actions**.
 - Harga, kuota, dan fasilitas **belum ada** di halaman: blok tier hanya placeholder, tidak ada angka karangan.
 - Rundown ditandai "sementara" karena Bang Bim belum final.
 - Foto pembicara dipotong dari flyer resmi (bukan foto studio). Ganti bila ada foto resmi.
 - Halaman ditandai "halaman uji" di footer sampai konten final disetujui.
+- Pratinjau tampilan tersimpan di `pratinjau/` (HP 375px dan desktop 1280px).
 
 ## Struktur
 
